@@ -7,14 +7,14 @@ load_dotenv()
 
 if __name__ == "__main__":
     pc = Pinecone(api_key=os.environ["PINECONE_API_KEY"])
-    index_name = "langchain-docs"
+    index_name = os.environ.get("INDEX_NAME", "langchain-docs")
 
     if pc.has_index(index_name):
         print(f"Index '{index_name}' already exists")
     else:
         pc.create_index(
             name=index_name,
-            dimension=1536,  # the size of OpenAI's text-embedding-3-small vectors
+            dimension=3072,  # the size of Gemini's gemini-embedding-001 vectors
             metric="cosine",
             spec=ServerlessSpec(cloud="aws", region="us-east-1"),
         )
