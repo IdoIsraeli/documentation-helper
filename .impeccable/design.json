@@ -1,0 +1,550 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T20:33:33+00:00",
+  "title": "Design System: docs-helper",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Ground",
+        "canonical": "#0f1115",
+        "oklch": "oklch(17.7% 0.009 264)",
+        "tonalRamp": [
+          "oklch(15% 0.009 264)",
+          "oklch(25% 0.008 264)",
+          "oklch(35% 0.008 264)",
+          "oklch(45% 0.007 264)",
+          "oklch(60% 0.006 264)",
+          "oklch(72% 0.005 264)",
+          "oklch(84% 0.004 264)",
+          "oklch(95% 0.003 264)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "#14161b",
+        "oklch": "oklch(20.0% 0.010 268)",
+        "tonalRamp": [
+          "oklch(15% 0.010 268)",
+          "oklch(25% 0.010 268)",
+          "oklch(35% 0.009 268)",
+          "oklch(45% 0.008 268)",
+          "oklch(60% 0.007 268)",
+          "oklch(72% 0.006 268)",
+          "oklch(84% 0.005 268)",
+          "oklch(95% 0.004 268)"
+        ]
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Raised",
+        "canonical": "#1d2027",
+        "oklch": "oklch(24.4% 0.014 267)",
+        "tonalRamp": [
+          "oklch(15% 0.013 267)",
+          "oklch(25% 0.014 267)",
+          "oklch(35% 0.013 267)",
+          "oklch(45% 0.012 267)",
+          "oklch(60% 0.010 267)",
+          "oklch(72% 0.009 267)",
+          "oklch(84% 0.007 267)",
+          "oklch(95% 0.006 267)"
+        ]
+      },
+      "seam": {
+        "role": "neutral",
+        "displayName": "Seam",
+        "canonical": "#2a2e37",
+        "oklch": "oklch(30.1% 0.017 266)",
+        "tonalRamp": [
+          "oklch(15% 0.015 266)",
+          "oklch(25% 0.017 266)",
+          "oklch(35% 0.017 266)",
+          "oklch(45% 0.015 266)",
+          "oklch(60% 0.013 266)",
+          "oklch(72% 0.011 266)",
+          "oklch(84% 0.010 266)",
+          "oklch(95% 0.008 266)"
+        ]
+      },
+      "seam-strong": {
+        "role": "neutral",
+        "displayName": "Seam Strong",
+        "canonical": "#3a3f4b",
+        "oklch": "oklch(36.8% 0.022 267)",
+        "tonalRamp": [
+          "oklch(15% 0.018 267)",
+          "oklch(25% 0.020 267)",
+          "oklch(35% 0.021 267)",
+          "oklch(45% 0.020 267)",
+          "oklch(60% 0.018 267)",
+          "oklch(72% 0.016 267)",
+          "oklch(84% 0.013 267)",
+          "oklch(95% 0.011 267)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Text",
+        "canonical": "#e8eaf0",
+        "oklch": "oklch(93.7% 0.008 271)",
+        "tonalRamp": [
+          "oklch(15% 0.003 271)",
+          "oklch(25% 0.004 271)",
+          "oklch(35% 0.004 271)",
+          "oklch(45% 0.005 271)",
+          "oklch(60% 0.006 271)",
+          "oklch(72% 0.007 271)",
+          "oklch(84% 0.008 271)",
+          "oklch(95% 0.008 271)"
+        ]
+      },
+      "text-body": {
+        "role": "neutral",
+        "displayName": "Text Body",
+        "canonical": "#d4d7df",
+        "oklch": "oklch(87.9% 0.011 270)",
+        "tonalRamp": [
+          "oklch(15% 0.005 270)",
+          "oklch(25% 0.006 270)",
+          "oklch(35% 0.007 270)",
+          "oklch(45% 0.007 270)",
+          "oklch(60% 0.009 270)",
+          "oklch(72% 0.010 270)",
+          "oklch(84% 0.011 270)",
+          "oklch(95% 0.011 270)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#8a90a0",
+        "oklch": "oklch(65.4% 0.025 269)",
+        "tonalRamp": [
+          "oklch(15% 0.015 269)",
+          "oklch(25% 0.017 269)",
+          "oklch(35% 0.019 269)",
+          "oklch(45% 0.021 269)",
+          "oklch(60% 0.024 269)",
+          "oklch(72% 0.023 269)",
+          "oklch(84% 0.021 269)",
+          "oklch(95% 0.019 269)"
+        ]
+      },
+      "lime": {
+        "role": "primary",
+        "displayName": "Signal Lime",
+        "canonical": "#c6f432",
+        "oklch": "oklch(90.3% 0.208 123)",
+        "tonalRamp": [
+          "oklch(15% 0.081 123)",
+          "oklch(25% 0.098 123)",
+          "oklch(35% 0.115 123)",
+          "oklch(45% 0.132 123)",
+          "oklch(60% 0.157 123)",
+          "oklch(72% 0.177 123)",
+          "oklch(84% 0.198 123)",
+          "oklch(95% 0.201 123)"
+        ]
+      },
+      "lime-hover": {
+        "role": "primary",
+        "displayName": "Lime Hover",
+        "canonical": "#d4ff52",
+        "oklch": "oklch(93.9% 0.198 122)",
+        "tonalRamp": [
+          "oklch(15% 0.071 122)",
+          "oklch(25% 0.087 122)",
+          "oklch(35% 0.103 122)",
+          "oklch(45% 0.119 122)",
+          "oklch(60% 0.144 122)",
+          "oklch(72% 0.163 122)",
+          "oklch(84% 0.182 122)",
+          "oklch(95% 0.196 122)"
+        ]
+      },
+      "lime-press": {
+        "role": "primary",
+        "displayName": "Lime Press",
+        "canonical": "#b2dc26",
+        "oklch": "oklch(83.5% 0.195 123)",
+        "tonalRamp": [
+          "oklch(15% 0.087 123)",
+          "oklch(25% 0.102 123)",
+          "oklch(35% 0.118 123)",
+          "oklch(45% 0.134 123)",
+          "oklch(60% 0.158 123)",
+          "oklch(72% 0.177 123)",
+          "oklch(84% 0.195 123)",
+          "oklch(95% 0.177 123)"
+        ]
+      },
+      "cyan": {
+        "role": "secondary",
+        "displayName": "Function Cyan",
+        "canonical": "#3fd8ff",
+        "oklch": "oklch(82.0% 0.134 219)",
+        "tonalRamp": [
+          "oklch(15% 0.061 219)",
+          "oklch(25% 0.072 219)",
+          "oklch(35% 0.083 219)",
+          "oklch(45% 0.094 219)",
+          "oklch(60% 0.110 219)",
+          "oklch(72% 0.123 219)",
+          "oklch(84% 0.132 219)",
+          "oklch(95% 0.120 219)"
+        ]
+      },
+      "pink": {
+        "role": "secondary",
+        "displayName": "Keyword Pink",
+        "canonical": "#ff4fa3",
+        "oklch": "oklch(69.5% 0.223 355)",
+        "tonalRamp": [
+          "oklch(15% 0.124 355)",
+          "oklch(25% 0.142 355)",
+          "oklch(35% 0.160 355)",
+          "oklch(45% 0.179 355)",
+          "oklch(60% 0.206 355)",
+          "oklch(72% 0.218 355)",
+          "oklch(84% 0.197 355)",
+          "oklch(95% 0.177 355)"
+        ]
+      },
+      "amber": {
+        "role": "secondary",
+        "displayName": "Pending Amber",
+        "canonical": "#ffb23e",
+        "oklch": "oklch(81.8% 0.153 73)",
+        "tonalRamp": [
+          "oklch(15% 0.070 73)",
+          "oklch(25% 0.083 73)",
+          "oklch(35% 0.095 73)",
+          "oklch(45% 0.107 73)",
+          "oklch(60% 0.126 73)",
+          "oklch(72% 0.141 73)",
+          "oklch(84% 0.151 73)",
+          "oklch(95% 0.137 73)"
+        ]
+      },
+      "amber-ink": {
+        "role": "secondary",
+        "displayName": "Amber Ink",
+        "canonical": "#ffd9a0",
+        "oklch": "oklch(90.4% 0.084 77)",
+        "tonalRamp": [
+          "oklch(15% 0.033 77)",
+          "oklch(25% 0.039 77)",
+          "oklch(35% 0.046 77)",
+          "oklch(45% 0.053 77)",
+          "oklch(60% 0.063 77)",
+          "oklch(72% 0.072 77)",
+          "oklch(84% 0.080 77)",
+          "oklch(95% 0.081 77)"
+        ]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Error Red",
+        "canonical": "#ff5a5f",
+        "oklch": "oklch(68.9% 0.200 22)",
+        "tonalRamp": [
+          "oklch(15% 0.113 22)",
+          "oklch(25% 0.129 22)",
+          "oklch(35% 0.145 22)",
+          "oklch(45% 0.161 22)",
+          "oklch(60% 0.186 22)",
+          "oklch(72% 0.195 22)",
+          "oklch(84% 0.176 22)",
+          "oklch(95% 0.158 22)"
+        ]
+      },
+      "red-ink": {
+        "role": "secondary",
+        "displayName": "Red Ink",
+        "canonical": "#ffc9ca",
+        "oklch": "oklch(88.4% 0.062 17)",
+        "tonalRamp": [
+          "oklch(15% 0.025 17)",
+          "oklch(25% 0.030 17)",
+          "oklch(35% 0.035 17)",
+          "oklch(45% 0.040 17)",
+          "oklch(60% 0.047 17)",
+          "oklch(72% 0.053 17)",
+          "oklch(84% 0.059 17)",
+          "oklch(95% 0.058 17)"
+        ]
+      },
+      "lavender": {
+        "role": "secondary",
+        "displayName": "Literal Lavender",
+        "canonical": "#b9a7ff",
+        "oklch": "oklch(77.7% 0.125 293)",
+        "tonalRamp": [
+          "oklch(15% 0.061 293)",
+          "oklch(25% 0.071 293)",
+          "oklch(35% 0.081 293)",
+          "oklch(45% 0.091 293)",
+          "oklch(60% 0.107 293)",
+          "oklch(72% 0.119 293)",
+          "oklch(84% 0.118 293)",
+          "oklch(95% 0.107 293)"
+        ]
+      },
+      "code-attr": {
+        "role": "neutral",
+        "displayName": "Code Attr",
+        "canonical": "#c9d1e3",
+        "oklch": "oklch(86.0% 0.026 267)",
+        "tonalRamp": [
+          "oklch(15% 0.011 267)",
+          "oklch(25% 0.013 267)",
+          "oklch(35% 0.015 267)",
+          "oklch(45% 0.018 267)",
+          "oklch(60% 0.021 267)",
+          "oklch(72% 0.023 267)",
+          "oklch(84% 0.026 267)",
+          "oklch(95% 0.024 267)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Empty-state heading only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Turn question headline."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Markdown answer prose, 70ch measure."
+      },
+      "ui": {
+        "displayName": "Ui",
+        "purpose": "Root text, composer input, example questions."
+      },
+      "control": {
+        "displayName": "Control",
+        "purpose": "Buttons, source titles, panel notes."
+      },
+      "label-caps": {
+        "displayName": "Label Caps",
+        "purpose": "Uppercase tracked panel headers (Sources, Example)."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Code block bodies."
+      },
+      "mono-meta": {
+        "displayName": "Mono Meta",
+        "purpose": "Turn numbers, in-view guide, status text, panel Q index."
+      }
+    },
+    "alphaTints": [
+      {
+        "name": "selection",
+        "value": "rgb(198 244 50 / 0.28)"
+      },
+      {
+        "name": "code-wash",
+        "value": "rgb(63 216 255 / 0.08)"
+      },
+      {
+        "name": "link-underline",
+        "value": "rgb(63 216 255 / 0.4)"
+      },
+      {
+        "name": "amber-border",
+        "value": "rgb(255 178 62 / 0.45)"
+      },
+      {
+        "name": "amber-wash",
+        "value": "rgb(255 178 62 / 0.06)"
+      },
+      {
+        "name": "amber-seam",
+        "value": "rgb(255 178 62 / 0.3)"
+      },
+      {
+        "name": "red-border",
+        "value": "rgb(255 90 95 / 0.5)"
+      },
+      {
+        "name": "red-wash",
+        "value": "rgb(255 90 95 / 0.06)"
+      }
+    ],
+    "focusRing": {
+      "value": "2px solid #c6f432",
+      "offset": "2px"
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "House ease for every transition and entrance."
+      },
+      {
+        "name": "duration-color",
+        "value": "160ms",
+        "purpose": "Background, border and colour changes on controls and cards."
+      },
+      {
+        "name": "duration-focus",
+        "value": "180ms",
+        "purpose": "Turn focus and dimming (opacity, fill, border)."
+      },
+      {
+        "name": "swap",
+        "value": "200-220ms, from opacity 0 and translateY(4px)",
+        "purpose": "Status text swap and toast entrance."
+      },
+      {
+        "name": "pulse",
+        "value": "1.2s ease-in-out infinite, opacity to 0.3",
+        "purpose": "Status dot while pending."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animations and transitions collapse to 0.01ms",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "1024px"
+      },
+      {
+        "name": "mobile",
+        "value": "640px"
+      }
+    ],
+    "layout": {
+      "barHeight": "52px",
+      "measure": "760px",
+      "sourcesWidth": "400px"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button (Ask)",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single lime action: Ask in the composer.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Ask</button>",
+      "css": ":host{--ground:#0f1115;--panel:#14161b;--raised:#1d2027;--seam:#2a2e37;--seam-strong:#3a3f4b;--text:#e8eaf0;--text-body:#d4d7df;--muted:#8a90a0;--lime:#c6f432;--cyan:#3fd8ff;--pink:#ff4fa3;--amber:#ffb23e;--red:#ff5a5f;--sans:'Geist Variable',system-ui,sans-serif;--mono:'Geist Mono Variable',ui-monospace,Menlo,monospace;--ease:cubic-bezier(0.22,1,0.36,1)} .ds-btn{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:6px;border:1px solid transparent;font:500 13px var(--sans);cursor:pointer;white-space:nowrap;transition:background-color 160ms var(--ease),border-color 160ms var(--ease),color 160ms var(--ease)} .ds-btn:focus-visible{outline:2px solid var(--lime);outline-offset:2px} .ds-btn-primary{background:var(--lime);color:var(--ground);font-weight:600} .ds-btn-primary:hover:not(:disabled){background:#d4ff52} .ds-btn-primary:active:not(:disabled){background:#b2dc26} .ds-btn-primary:disabled{background:rgb(198 244 50 / 0.14);color:rgb(198 244 50 / 0.62);border-color:rgb(198 244 50 / 0.28);cursor:not-allowed}"
+    },
+    {
+      "name": "Outline Button (New chat)",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary header action, isolated at the far right.",
+      "html": "<button class=\"ds-btn ds-btn-outline\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"M12 5v14\"/></svg>New chat</button>",
+      "css": ":host{--ground:#0f1115;--panel:#14161b;--raised:#1d2027;--seam:#2a2e37;--seam-strong:#3a3f4b;--text:#e8eaf0;--text-body:#d4d7df;--muted:#8a90a0;--lime:#c6f432;--cyan:#3fd8ff;--pink:#ff4fa3;--amber:#ffb23e;--red:#ff5a5f;--sans:'Geist Variable',system-ui,sans-serif;--mono:'Geist Mono Variable',ui-monospace,Menlo,monospace;--ease:cubic-bezier(0.22,1,0.36,1)} .ds-btn{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:6px;border:1px solid transparent;font:500 13px var(--sans);cursor:pointer;white-space:nowrap;transition:background-color 160ms var(--ease),border-color 160ms var(--ease),color 160ms var(--ease)} .ds-btn:focus-visible{outline:2px solid var(--lime);outline-offset:2px} .ds-btn-outline{background:transparent;border-color:var(--seam-strong);color:var(--text)} .ds-btn-outline:hover:not(:disabled){background:var(--raised)} .ds-btn-outline:active:not(:disabled){background:var(--seam)} .ds-btn-outline:disabled{color:var(--muted);border-color:var(--seam);cursor:not-allowed}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Borderless inline action: Undo, Retry, Remove.",
+      "html": "<button class=\"ds-btn ds-btn-quiet\">Retry</button>",
+      "css": ":host{--ground:#0f1115;--panel:#14161b;--raised:#1d2027;--seam:#2a2e37;--seam-strong:#3a3f4b;--text:#e8eaf0;--text-body:#d4d7df;--muted:#8a90a0;--lime:#c6f432;--cyan:#3fd8ff;--pink:#ff4fa3;--amber:#ffb23e;--red:#ff5a5f;--sans:'Geist Variable',system-ui,sans-serif;--mono:'Geist Mono Variable',ui-monospace,Menlo,monospace;--ease:cubic-bezier(0.22,1,0.36,1)} .ds-btn{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border-radius:6px;border:1px solid transparent;font:500 13px var(--sans);cursor:pointer;white-space:nowrap;transition:background-color 160ms var(--ease),border-color 160ms var(--ease),color 160ms var(--ease)} .ds-btn:focus-visible{outline:2px solid var(--lime);outline-offset:2px} .ds-btn-quiet{background:transparent;color:var(--text);height:28px;padding:0 8px} .ds-btn-quiet:hover{background:var(--raised)} .ds-btn-quiet:active{background:var(--seam)}"
+    },
+    {
+      "name": "Source Card",
+      "kind": "card",
+      "refersTo": "source-card",
+      "description": "Signature: a docs source written as a Python import line, linking to the real page.",
+      "html": "<a class=\"ds-source\" href=\"#\"><code class=\"ds-import\"><span class=\"ds-kw\">from</span> langchain.agents <span class=\"ds-kw\">import</span> <span class=\"ds-fn\">create_agent</span></code><span class=\"ds-meta\"><span class=\"ds-title\"><span class=\"ds-n\">1</span>Agents</span><span class=\"ds-path\">oss/python/langchain/agents</span></span><span class=\"ds-go\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></span></a>",
+      "css": ":host{--ground:#0f1115;--panel:#14161b;--raised:#1d2027;--seam:#2a2e37;--seam-strong:#3a3f4b;--text:#e8eaf0;--text-body:#d4d7df;--muted:#8a90a0;--lime:#c6f432;--cyan:#3fd8ff;--pink:#ff4fa3;--amber:#ffb23e;--red:#ff5a5f;--sans:'Geist Variable',system-ui,sans-serif;--mono:'Geist Mono Variable',ui-monospace,Menlo,monospace;--ease:cubic-bezier(0.22,1,0.36,1)} .ds-source{display:grid;grid-template-columns:1fr 16px;gap:8px 10px;padding:12px 12px 12px 14px;border:1px solid var(--seam);border-radius:6px;background:var(--ground);text-decoration:none;color:var(--text);font-family:var(--sans);transition:border-color 160ms var(--ease)} .ds-source:hover{border-color:var(--lime)} .ds-source:hover .ds-go{color:var(--lime)} .ds-source:focus-visible{outline:2px solid var(--lime);outline-offset:2px} .ds-source:active{background:var(--panel)} .ds-import{grid-column:1;font:400 13px/1.5 var(--mono);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0} .ds-kw{color:var(--pink)} .ds-fn{color:var(--cyan)} .ds-meta{grid-column:1;display:flex;gap:2px 10px;align-items:baseline;min-width:0} .ds-title{display:inline-flex;gap:8px;align-items:baseline;font-size:13px;font-weight:500;flex:none} .ds-n{font:500 11px var(--mono);color:var(--muted)} .ds-path{font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0} .ds-go{grid-column:2;grid-row:1;color:var(--muted);transition:color 160ms var(--ease)}"
+    },
+    {
+      "name": "Status Line",
+      "kind": "custom",
+      "refersTo": "status-line",
+      "description": "Amber in-place progress pill while an answer is written.",
+      "html": "<p class=\"ds-status\" role=\"status\"><span class=\"ds-dot\"></span><span>Reading retrieved pages…</span></p>",
+      "css": ":host{--ground:#0f1115;--panel:#14161b;--raised:#1d2027;--seam:#2a2e37;--seam-strong:#3a3f4b;--text:#e8eaf0;--text-body:#d4d7df;--muted:#8a90a0;--lime:#c6f432;--cyan:#3fd8ff;--pink:#ff4fa3;--amber:#ffb23e;--red:#ff5a5f;--sans:'Geist Variable',system-ui,sans-serif;--mono:'Geist Mono Variable',ui-monospace,Menlo,monospace;--ease:cubic-bezier(0.22,1,0.36,1)} .ds-status{display:inline-flex;align-items:center;gap:8px;margin:0;font:500 12px var(--mono);color:var(--amber);border:1px solid rgb(255 178 62 / 0.35);border-radius:999px;padding:4px 12px 4px 10px} .ds-dot{width:6px;height:6px;border-radius:50%;background:var(--amber);animation:ds-pulse 1.2s ease-in-out infinite} @keyframes ds-pulse{50%{opacity:.3}} @media (prefers-reduced-motion: reduce){.ds-dot{animation:none}}"
+    },
+    {
+      "name": "Not-covered Notice",
+      "kind": "custom",
+      "refersTo": "notice-gap",
+      "description": "Amber notice marking an answer the docs don't cover.",
+      "html": "<div class=\"ds-notice\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 8v4\"/><path d=\"M12 16h.01\"/></svg><p><strong>Not covered in the docs.</strong> These are the nearest pages the search found.</p></div>",
+      "css": ":host{--ground:#0f1115;--panel:#14161b;--raised:#1d2027;--seam:#2a2e37;--seam-strong:#3a3f4b;--text:#e8eaf0;--text-body:#d4d7df;--muted:#8a90a0;--lime:#c6f432;--cyan:#3fd8ff;--pink:#ff4fa3;--amber:#ffb23e;--red:#ff5a5f;--sans:'Geist Variable',system-ui,sans-serif;--mono:'Geist Mono Variable',ui-monospace,Menlo,monospace;--ease:cubic-bezier(0.22,1,0.36,1)} .ds-notice{display:grid;grid-template-columns:16px 1fr;gap:10px;align-items:start;padding:12px 14px;border:1px solid rgb(255 178 62 / 0.45);border-radius:6px;background:rgb(255 178 62 / 0.06);color:#ffd9a0;font:400 14px/1.5 var(--sans)} .ds-notice svg{margin-top:2px;color:var(--amber)} .ds-notice p{margin:0} .ds-notice strong{color:var(--amber)}"
+    },
+    {
+      "name": "Composer",
+      "kind": "input",
+      "refersTo": "composer-field",
+      "description": "Docked question field with the lime Ask button.",
+      "html": "<div class=\"ds-field\"><textarea rows=\"1\" placeholder=\"Ask about the LangChain Python docs\" aria-label=\"Question\"></textarea><button class=\"ds-ask\">Ask</button></div>",
+      "css": ":host{--ground:#0f1115;--panel:#14161b;--raised:#1d2027;--seam:#2a2e37;--seam-strong:#3a3f4b;--text:#e8eaf0;--text-body:#d4d7df;--muted:#8a90a0;--lime:#c6f432;--cyan:#3fd8ff;--pink:#ff4fa3;--amber:#ffb23e;--red:#ff5a5f;--sans:'Geist Variable',system-ui,sans-serif;--mono:'Geist Mono Variable',ui-monospace,Menlo,monospace;--ease:cubic-bezier(0.22,1,0.36,1)} .ds-field{display:flex;align-items:flex-end;gap:10px;background:var(--raised);border:1px solid var(--seam-strong);border-radius:8px;padding:8px 8px 8px 16px;transition:border-color 160ms var(--ease);max-width:760px} .ds-field:focus-within{border-color:var(--lime)} .ds-field textarea{flex:1;min-height:32px;resize:none;border:0;outline:0;background:transparent;color:var(--text);caret-color:var(--lime);font:400 15px/1.5 var(--sans);padding:5px 0} .ds-field textarea::placeholder{color:var(--muted)} .ds-ask{height:32px;padding:0 12px;border:0;border-radius:6px;background:var(--lime);color:var(--ground);font:600 13px var(--sans);cursor:pointer;transition:background-color 160ms var(--ease)} .ds-ask:hover{background:#d4ff52} .ds-ask:active{background:#b2dc26} .ds-ask:focus-visible{outline:2px solid var(--lime);outline-offset:2px}"
+    },
+    {
+      "name": "Focused Turn",
+      "kind": "card",
+      "refersTo": "turn-focused",
+      "description": "A numbered thread turn lifted onto the panel surface.",
+      "html": "<article class=\"ds-turn\"><header class=\"ds-q\"><span class=\"ds-qn\">Q1</span><h2>What are deep agents?</h2></header><p class=\"ds-a\">Deep agents are agents that plan, use a file system, and spawn subagents for long tasks.</p></article>",
+      "css": ":host{--ground:#0f1115;--panel:#14161b;--raised:#1d2027;--seam:#2a2e37;--seam-strong:#3a3f4b;--text:#e8eaf0;--text-body:#d4d7df;--muted:#8a90a0;--lime:#c6f432;--cyan:#3fd8ff;--pink:#ff4fa3;--amber:#ffb23e;--red:#ff5a5f;--sans:'Geist Variable',system-ui,sans-serif;--mono:'Geist Mono Variable',ui-monospace,Menlo,monospace;--ease:cubic-bezier(0.22,1,0.36,1)} .ds-turn{padding:20px 24px 24px;border:1px solid var(--seam);border-radius:8px;background:var(--panel);color:var(--text);font-family:var(--sans)} .ds-q{display:flex;gap:12px;align-items:baseline;margin-bottom:14px} .ds-qn{font:500 12px var(--mono);color:var(--lime);font-variant-numeric:tabular-nums} .ds-q h2{margin:0;font-size:19px;font-weight:600;line-height:1.35;letter-spacing:-0.01em} .ds-a{margin:0;color:var(--text-body);font-size:15.5px;line-height:1.65}"
+    },
+    {
+      "name": "Example Question",
+      "kind": "button",
+      "refersTo": "example-question",
+      "description": "Empty-state starter question with a lime mono letter.",
+      "html": "<button class=\"ds-ex\"><span class=\"ds-exn\">a</span>What are deep agents?</button>",
+      "css": ":host{--ground:#0f1115;--panel:#14161b;--raised:#1d2027;--seam:#2a2e37;--seam-strong:#3a3f4b;--text:#e8eaf0;--text-body:#d4d7df;--muted:#8a90a0;--lime:#c6f432;--cyan:#3fd8ff;--pink:#ff4fa3;--amber:#ffb23e;--red:#ff5a5f;--sans:'Geist Variable',system-ui,sans-serif;--mono:'Geist Mono Variable',ui-monospace,Menlo,monospace;--ease:cubic-bezier(0.22,1,0.36,1)} .ds-ex{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:12px 16px;border:1px solid var(--seam);border-radius:6px;background:var(--panel);color:var(--text);font:400 15px var(--sans);cursor:pointer;transition:border-color 160ms var(--ease)} .ds-ex:hover{border-color:var(--lime)} .ds-ex:active{background:var(--raised)} .ds-ex:focus-visible{outline:2px solid var(--lime);outline-offset:2px} .ds-exn{font:500 12px var(--mono);color:var(--lime);width:2ch;flex:none}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Night Console",
+    "overview": "docs-helper is a dark coding console for asking the docs, set to sit beside an editor. The screen is a graphite workbench divided by one-pixel seams, with syntax colours that each do one job. Provenance is the loudest thing on screen. Sources are not chips tucked under an answer. They sit in their own panel, written as Python import lines (`from langchain.agents import create_agent`), so a developer reads them the way they read their own code.\n\nThe thread is a reading column, not a chat-bubble stream. Each turn is numbered (Q1, Q2 ...). The turn on the reading line lifts onto a panel surface, and the others dim back. The header tells you which questions are in view. Progress shows as one amber status line that changes in place. Nothing is decorative. Every colour, mono figure and seam marks state, structure or code.\n\nThis system rejects the centred chat-bubble column, source chips under the answer, glassy or shadowed cards, gradient accents, and light-mode-first palettes adapted for dark.",
+    "keyCharacteristics": [
+      "Graphite surfaces in three tonal steps (ground, panel, raised), separated by 1px seams, with no shadows anywhere.",
+      "Six syntax accents, each with exactly one job; lime is the only action colour.",
+      "Geist for UI and reading, Geist Mono for code, figures, counters and import lines.",
+      "Panel headers set in small tracked caps (11px, 0.1em).",
+      "Two-pane desktop layout (thread + 400px Sources panel) that collapses to one column with inline sources at 1024px and below."
+    ],
+    "rules": [
+      {
+        "name": "The One Job Rule",
+        "body": "Each accent has a single meaning: lime is action and selection, cyan is code and functions, pink is keywords, amber is in progress or not covered, red is errors, lavender is literals. Do not use an accent for anything outside its job.",
+        "section": "colors"
+      },
+      {
+        "name": "The Amber Honesty Rule",
+        "body": "An answer the docs don't cover is amber all the way through: the notice, the panel note, and the seams around its nearest pages. It never uses lime, so it can't pass for a sourced answer.",
+        "section": "colors"
+      },
+      {
+        "name": "The Seam, Not Shadow Rule",
+        "body": "To separate or lift something, step it up one surface tone and/or give it a 1px seam. The focused turn shows how: panel fill, seam border, full opacity, against dimmed neighbours at 0.62 opacity.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** separate surfaces with 1px seams (#2a2e37) and tonal steps (#0f1115, then #14161b, then #1d2027).",
+      "**Do** keep lime (#c6f432) for actions, selection and focus only, with one lime action per region.",
+      "**Do** set figures, counters, identifiers and source lines in Geist Mono, with tabular numerals where they count.",
+      "**Do** mark not-covered and in-progress states in amber (#ffb23e) from end to end, and errors in red (#ff5a5f) only.",
+      "**Do** write sources as import lines (pink keywords, cyan names) and give them their own panel.",
+      "**Do** use 160ms for colour transitions, 180ms for turn focus and 200 to 220ms for entrances, all on cubic-bezier(0.22, 1, 0.36, 1), and respect reduced motion."
+    ],
+    "donts": [
+      "**Don't** add box-shadows, glows or glass blur. The system is flat.",
+      "**Don't** put sources in chips under the answer on desktop. Inline sources are the narrow-screen fallback only.",
+      "**Don't** give an accent a second job (cyan as a button, amber as a highlight, red for anything that isn't an error).",
+      "**Don't** wrap the conversation in centred chat bubbles.",
+      "**Don't** use corners larger than 8px, except the status pill."
+    ]
+  }
+}
